@@ -17,7 +17,7 @@
 %%%-------------------------------------------------------------------
 {application, p1_acme,
  [{description,  "ACME client"},
-  {vsn,          "1.0.31"},
+  {vsn,          "1.0.32"},
   {modules,      []},
   {registered,   []},
   {applications, [kernel, stdlib,
@@ -27,7 +27,7 @@
   {mod,          {p1_acme, []}},
 
   %% hex.pm packaging:
-  {licenses, ["Apache 2.0"]},
+  {licenses, ["Apache-2.0"]},
   {links, [{"Github", "https://github.com/processone/p1_acme"}]}
 ]}.
 
